@@ -1,0 +1,11 @@
+pandas>=2.2,<3
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+matplotlib>=3.8,<4
+seaborn>=0.13,<1
+requests>=2.31,<3
+joblib>=1.4,<2
+pyarrow>=16,<25
+openpyxl>=3.1,<4
+xgboost>=2.0,<4
+catboost>=1.2,<2
